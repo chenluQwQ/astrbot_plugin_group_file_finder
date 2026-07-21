@@ -1,0 +1,81 @@
+{
+  "enabled": {
+    "description": "启用群文件查找",
+    "type": "bool",
+    "default": true
+  },
+  "enable_llm_tool": {
+    "description": "允许 LLM 在自然对话中调用群文件查找工具",
+    "type": "bool",
+    "default": true
+  },
+  "enable_llm_write_tools": {
+    "description": "允许 LLM 调用上传、删除、建文件夹和移动工具",
+    "type": "bool",
+    "default": true
+  },
+  "allowed_group_ids": {
+    "description": "允许使用插件的群号；留空表示所有群",
+    "type": "list",
+    "items": {
+      "type": "string"
+    },
+    "default": []
+  },
+  "send_strategy": {
+    "description": "发送策略：auto 优先复用 file_id，失败后用直链；file_id 仅复用；url 仅用直链",
+    "type": "string",
+    "default": "auto",
+    "hint": "SnowLuma 推荐 auto；其他 OneBot 11 实现若不支持 file_id 文件段，也可使用 auto 或 url"
+  },
+  "upload_admin_only": {
+    "description": "仅允许 AstrBot 管理员、群主或群管理员上传群文件",
+    "type": "bool",
+    "default": false
+  },
+  "delete_admin_only": {
+    "description": "仅允许 AstrBot 管理员、群主或群管理员删除群文件（强烈建议开启）",
+    "type": "bool",
+    "default": true
+  },
+  "manage_admin_only": {
+    "description": "仅允许 AstrBot 管理员、群主或群管理员新建文件夹和移动群文件",
+    "type": "bool",
+    "default": true
+  },
+  "write_cooldown_seconds": {
+    "description": "同一机器人账号在同一群执行两次写操作的最小间隔秒数",
+    "type": "int",
+    "default": 0
+  },
+  "cache_seconds": {
+    "description": "群文件列表缓存秒数；0 表示不缓存",
+    "type": "int",
+    "default": 30
+  },
+  "max_depth": {
+    "description": "递归搜索子文件夹的最大深度",
+    "type": "int",
+    "default": 8
+  },
+  "max_scan_items": {
+    "description": "单次最多扫描的文件与文件夹总数",
+    "type": "int",
+    "default": 3000
+  },
+  "max_candidates": {
+    "description": "搜索结果不唯一时最多展示的候选数",
+    "type": "int",
+    "default": 10
+  },
+  "max_list_items": {
+    "description": "浏览当前目录时最多展示的直接子项数",
+    "type": "int",
+    "default": 50
+  },
+  "max_generated_upload_mb": {
+    "description": "工作区文件通过 LLM 工具上传时的大小上限（MB）",
+    "type": "int",
+    "default": 20
+  }
+}
