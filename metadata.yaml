@@ -2,5 +2,5 @@ name: astrbot_plugin_group_file_finder
 display_name: QQ 群文件查找
 desc: 逐层浏览、递归查找、上传和管理 QQ 群文件；支持命令与 LLM 工具
 version: 1.6.0
-author: Codex
+author: Chenlu,Codex
 astrbot_version: ">=4.0.0"
