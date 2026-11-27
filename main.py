@@ -37,7 +37,7 @@ from .core.group_file_finder import (
 
 @register(
     "group_file_finder",
-    "Codex",
+    "chenluQwQ",
     "逐层浏览、递归查找和管理 QQ 群文件",
     "1.6.0",
 )
