@@ -39,7 +39,7 @@ from .core.group_file_finder import (
     "group_file_finder",
     "chenluQwQ",
     "逐层浏览、递归查找和管理 QQ 群文件",
-    "1.6.0",
+    "1.6.1",
 )
 class GroupFileFinderPlugin(Star):
     def __init__(
